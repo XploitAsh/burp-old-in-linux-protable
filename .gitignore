@@ -1,0 +1,14 @@
+# Never commit Burp Suite or any loader/keygen binaries — supply your own locally.
+*.jar
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local JDK / temp artifacts
+/opt/
+*.tar.gz
