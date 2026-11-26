@@ -8,9 +8,9 @@ Older Burp builds require Java 8. Modern distros ship Java 17/21, so Burp fails
 to start. This installer sets up a self-contained JDK 8 under `/opt/jdk-8` and
 wires up a launcher — leaving every other JDK on your system untouched.
 
-> **Note:** This repository contains **only the scripts and launcher**. It does
-> **not** include Burp Suite or any loader/keygen. You must supply your own
-> legally obtained Burp Suite `.jar` (and, if you use one, your loader `.jar`).
+> **Note:** You must place the Burp Suite loader and keygen `.jar` files inside
+> this folder. The installer auto-detects them from this directory, so without
+> them the launcher cannot start Burp Suite.
 
 ## What it does
 
